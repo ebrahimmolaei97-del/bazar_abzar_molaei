@@ -1,0 +1,12 @@
+{
+  "name": "bazaar-abzar-molaei",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix apps/web install && npm --prefix apps/web run build",
+    "deploy": "wrangler deploy",
+    "dev:web": "npm --prefix apps/web run dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
