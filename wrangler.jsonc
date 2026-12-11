@@ -1,9 +1,20 @@
 {
   "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
   "name": "bazar-abzar-molaei",
+  "main": "./src/worker.ts",
   "compatibility_date": "2026-12-12",
   "assets": {
     "directory": "./apps/web/out",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bazar-abzar-molaei-db",
+      "database_id": "058b95c1-d590-43d4-a8ef-e4692b958c48",
+      "migrations_dir": "./migrations"
+    }
+  ]
 }
