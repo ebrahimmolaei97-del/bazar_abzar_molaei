@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "build": "npm --prefix apps/web install && npm --prefix apps/web run build",
-    "deploy": "wrangler deploy",
+    "deploy": "wrangler d1 migrations apply bazar-abzar-molaei-db --remote && wrangler deploy",
     "dev:web": "npm --prefix apps/web run dev"
   },
   "devDependencies": {
