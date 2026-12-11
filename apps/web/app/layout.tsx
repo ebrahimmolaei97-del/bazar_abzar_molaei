@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'بازار ابزار | خرید و مقایسه تأمین‌کنندگان',
-  description: 'بازار تخصصی ابزار، برق و تأسیسات'
+  title: 'بازرگانی مولایی | فروشگاه اینترنتی ابزار و تجهیزات',
+  description: 'خرید آنلاین ابزار، لوازم برق و تجهیزات ساختمانی از بازرگانی مولایی'
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
